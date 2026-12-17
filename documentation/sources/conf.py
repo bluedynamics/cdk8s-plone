@@ -17,7 +17,8 @@
 
 # -- Project information -----------------------------------------------------
 
-project = "cdk8s-plone"
+project = "Cloudbrine Deployment CDK8s · cdk8s-plone"
+html_title = project
 copyright = "2024-2025, Klein & Partner KG"
 author = "Blue Dynamics Alliance Contributors"
 

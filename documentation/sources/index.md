@@ -7,9 +7,11 @@ myst:
     "keywords": "Plone, cdk8s, Kubernetes, Volto, CMS, infrastructure as code"
 ---
 
-# cdk8s-plone documentation
+# Cloudbrine Deployment CDK8s
 
 <!-- diataxis: landing -->
+
+`cdk8s-plone` is part of [Cloudbrine](https://cloudbrine.org/).
 
 ```{image} _static/logo.svg
 :alt: cdk8s-plone logo

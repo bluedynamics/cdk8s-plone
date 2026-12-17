@@ -1,5 +1,7 @@
 # CDK8S Plone
 
+**Cloudbrine Deployment CDK8s**, part of [Cloudbrine](https://cloudbrine.org/)
+
 > TypeScript and Python library for deploying Plone CMS to Kubernetes using CDK8S
 
 [![npm version](https://badge.fury.io/js/%40bluedynamics%2Fcdk8s-plone.svg)](https://www.npmjs.com/package/@bluedynamics/cdk8s-plone)
