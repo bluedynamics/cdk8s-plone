@@ -1,5 +1,7 @@
 # CDK8S Plone
 
+**Cloudbrine Deployment CDK8s**, part of [Cloudbrine](https://cloudbrine.org/)
+
 > TypeScript and Python library for deploying Plone CMS to Kubernetes using CDK8S
 
 [![npm version](https://badge.fury.io/js/%40bluedynamics%2Fcdk8s-plone.svg)](https://www.npmjs.com/package/@bluedynamics/cdk8s-plone)
@@ -64,11 +66,11 @@ kubectl apply -f dist/
 
 ## Documentation
 
-**📚 Full documentation:** https://bluedynamics.github.io/cdk8s-plone/
+**📚 Full documentation:** https://cdk8s-plone.cloudbrine.org/
 
-- [Quick Start Tutorial](https://bluedynamics.github.io/cdk8s-plone/tutorials/01-quick-start.html)
-- [Configuration Reference](https://bluedynamics.github.io/cdk8s-plone/reference/configuration-options.html)
-- [Architecture Overview](https://bluedynamics.github.io/cdk8s-plone/explanation/architecture.html)
+- [Quick Start Tutorial](https://cdk8s-plone.cloudbrine.org/tutorials/01-quick-start.html)
+- [Configuration Reference](https://cdk8s-plone.cloudbrine.org/reference/configuration-options.html)
+- [Architecture Overview](https://cdk8s-plone.cloudbrine.org/explanation/architecture.html)
 - [Complete API Documentation](./API.md)
 
 ## Examples
@@ -113,7 +115,7 @@ new Plone(chart, 'my-plone', {
 - **Python 3.8+** (for Python) - [Install Python](https://www.python.org/)
 - **Kubernetes cluster** (local or cloud)
 
-For detailed setup instructions, see [Setup Prerequisites](https://bluedynamics.github.io/cdk8s-plone/how-to/setup-prerequisites.html).
+For detailed setup instructions, see [Setup Prerequisites](https://cdk8s-plone.cloudbrine.org/how-to/setup-prerequisites.html).
 
 ## Development
 

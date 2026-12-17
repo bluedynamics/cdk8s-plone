@@ -4,7 +4,7 @@ This directory contains the complete documentation for cdk8s-plone, built using 
 
 ## 📚 View Documentation
 
-**Published documentation:** https://bluedynamics.github.io/cdk8s-plone/
+**Published documentation:** https://cdk8s-plone.cloudbrine.org/
 
 ## 🏗️ Building Documentation Locally
 
@@ -223,7 +223,7 @@ Documentation will be automatically deployed to GitHub Pages via GitHub Actions:
 1. **Trigger:** Push to `main` branch or manual workflow dispatch
 2. **Build:** Ubuntu runner builds documentation with Sphinx
 3. **Deploy:** Artifacts uploaded to GitHub Pages
-4. **URL:** https://bluedynamics.github.io/cdk8s-plone/
+4. **URL:** https://cdk8s-plone.cloudbrine.org/
 
 ## 📦 Dependencies
 
