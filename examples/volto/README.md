@@ -281,7 +281,7 @@ kubectl get all -l app.kubernetes.io/part-of=plone
 
 ## References
 
-- [cdk8s-plone Documentation](https://bluedynamics.github.io/cdk8s-plone/)
+- [cdk8s-plone Documentation](https://cdk8s-plone.cloudbrine.org/)
 - [Plone 6 Documentation](https://6.docs.plone.org/)
 - [CloudNativePG Documentation](https://cloudnative-pg.io/documentation/)
 - [CDK8S Documentation](https://cdk8s.io/)

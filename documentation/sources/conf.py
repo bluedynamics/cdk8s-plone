@@ -18,7 +18,7 @@
 # -- Project information -----------------------------------------------------
 
 project = "cdk8s-plone"
-copyright = "2024-2025, Blue Dynamics Alliance"
+copyright = "2024-2025, Klein & Partner KG"
 author = "Blue Dynamics Alliance Contributors"
 
 # The full version, including alpha/beta/rc tags
@@ -70,59 +70,26 @@ exclude_patterns = []
 
 # mermaid options
 mermaid_output_format = "raw"  # Use client-side rendering with mermaid.js
+# Vendored Mermaid, so no page loads it from a third-party host
+mermaid_use_local = "mermaid/mermaid.esm.min.mjs"
+
 # -- Options for HTML output -------------------------------------------------
 
-# Base URL for GitHub Pages deployment
-# Set to "" for local development, or the full Pages URL for deployment
-# This makes absolute paths in logo_target work correctly with path prefix
-html_baseurl = "https://bluedynamics.github.io/cdk8s-plone"
+# Canonical base URL of the published documentation.
+html_baseurl = "https://cdk8s-plone.cloudbrine.org/"
 
 # The theme to use for HTML and HTML Help pages.
 # Shibuya, matching the rest of the Cloudbrine ecosystem.
 html_theme = "shibuya"
 
 html_theme_options = {
-    "logo_target": "/cdk8s-plone/",
+    "logo_target": "/",
+    "show_ai_links": False,
     "accent_color": "cyan",
     "color_mode": "dark",
     "dark_code": True,
     "nav_links": [
-        {
-            "title": "Ecosystem",
-            "url": "https://bluedynamics.github.io/zodb-pgjsonb/ecosystem.html",
-            "children": [
-                {
-                    "title": "Dashboard",
-                    "url": "https://bluedynamics.github.io/zodb-pgjsonb/ecosystem.html",
-                    "summary": "Overview of all packages",
-                },
-                {
-                    "title": "zodb-pgjsonb",
-                    "url": "https://bluedynamics.github.io/zodb-pgjsonb/",
-                    "summary": "PostgreSQL JSONB storage",
-                },
-                {
-                    "title": "zodb-json-codec",
-                    "url": "https://bluedynamics.github.io/zodb-json-codec/",
-                    "summary": "Rust pickle↔JSON transcoder",
-                },
-                {
-                    "title": "plone-pgcatalog",
-                    "url": "https://bluedynamics.github.io/plone-pgcatalog/",
-                    "summary": "PostgreSQL-backed catalog",
-                },
-                {
-                    "title": "plone-pgthumbor",
-                    "url": "https://bluedynamics.github.io/plone-pgthumbor/",
-                    "summary": "Thumbor image scaling",
-                },
-                {
-                    "title": "cdk8s-plone",
-                    "url": "https://bluedynamics.github.io/cdk8s-plone/",
-                    "summary": "Deploy Plone to Kubernetes",
-                },
-            ],
-        },
+        {"title": "Cloudbrine", "url": "https://cloudbrine.org/"},
         {
             "title": "GitHub",
             "url": "https://github.com/bluedynamics/cdk8s-plone",

@@ -327,7 +327,7 @@ If you later want to migrate to Volto:
 
 ## References
 
-- [cdk8s-plone Documentation](https://bluedynamics.github.io/cdk8s-plone/)
+- [cdk8s-plone Documentation](https://cdk8s-plone.cloudbrine.org/)
 - [Plone 6 Documentation](https://6.docs.plone.org/)
 - [Plone Classic UI Guide](https://6.docs.plone.org/classic-ui/) (upstream docs; Blicca is the new name for Classic UI)
 - [CloudNativePG Documentation](https://cloudnative-pg.io/documentation/)

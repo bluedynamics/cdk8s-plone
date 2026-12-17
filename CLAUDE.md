@@ -233,7 +233,7 @@ make clean && make docs
 
 - Documentation auto-deploys to GitHub Pages on push to `main`
 - Workflow: `.github/workflows/documentation.yml`
-- Published at: `https://bluedynamics.github.io/cdk8s-plone/`
+- Published at: `https://cdk8s-plone.cloudbrine.org/`
 
 ## Testing
 

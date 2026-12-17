@@ -284,7 +284,7 @@ Shard options are ignored for non-shard directors (`round_robin`, `random`, `has
 
 ## Upgrading from cloud-vinyl 1.0 or 1.1
 
-1. Upgrade the operator and its CRD to 1.2.0 first, following the [cloud-vinyl upgrade guide](https://bluedynamics.github.io/cloud-vinyl/how-to/upgrade.html#upgrade-1-2-recv-routing).
+1. Upgrade the operator and its CRD to 1.2.0 first, following the [cloud-vinyl upgrade guide](https://cloud-vinyl.cloudbrine.org/how-to/upgrade.html#upgrade-1-2-recv-routing).
    An older CRD drops `vclRecvRouting` without an error.
 2. Review the manifest diff.
    Volto deployments without a custom `vclRecvSnippet` gain the default routing in `vclRecvRouting`.

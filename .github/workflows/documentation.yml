@@ -43,4 +43,5 @@ jobs:
         publish_branch: gh-pages
         github_token: ${{ secrets.GITHUB_TOKEN }}
         publish_dir: documentation/html/
+        cname: cdk8s-plone.cloudbrine.org
         force_orphan: true
